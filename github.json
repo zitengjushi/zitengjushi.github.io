@@ -1,12 +1,28 @@
 {
     "urls": [
         {
-            "name": "牛虎 2026-12-01",
+            "name": "牛虎 2026-12-02",
             "url": "https://raw.githubusercontent.com/niubihu1/tvbox/refs/heads/main/1.json"
         },
         {
-            "name": "ggrrttyyiii 2026-12-01",
+            "name": "ggrrttyyiii 2026-12-02",
             "url": "https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
+        },
+        {
+            "name": "thqPrivateRepo 2026-12-02",
+            "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox.json"
+        },
+        {
+            "name": "爬虫单仓 2026-12-02",
+            "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-self.json"
+        },
+        {
+            "name": "zheng197600 2026-12-02",
+            "url": "https://raw.githubusercontent.com/zheng197600/tvbox/refs/heads/main/0820.json"
+        },
+        {
+            "name": "潇洒 2026-12-02",
+            "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json"
         },
         {
             "name": "EasyTV主力 2026-12-01",
@@ -15,22 +31,6 @@
         {
             "url": "https://raw.githubusercontent.com/maoystv/6/refs/heads/main/000.json",
             "name": "分享者 2026-12-01"
-        },
-        {
-            "name": "thqPrivateRepo 2026-12-01",
-            "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox.json"
-        },
-        {
-            "name": "爬虫单仓 2026-12-01",
-            "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-self.json"
-        },
-        {
-            "name": "zheng197600 2026-12-01",
-            "url": "https://raw.githubusercontent.com/zheng197600/tvbox/refs/heads/main/0820.json"
-        },
-        {
-            "name": "潇洒 2026-11-30",
-            "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json"
         },
         {
             "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",

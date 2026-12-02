@@ -2,11 +2,27 @@
     "urls": [
         {
             "url": "https://qist.ugigc.dpdns.org/jsm.json",
-            "name": "qist [2026-12-01]✓"
+            "name": "qist [2026-12-02]✓"
         },
         {
             "url": "https://qist.ugigc.dpdns.org/dianshi.json",
-            "name": "qist2 [2026-12-01]✓"
+            "name": "qist2 [2026-12-02]✓"
+        },
+        {
+            "url": "https://9280.kstore.vip/newwex.json",
+            "name": "王二小 [2026-12-02]✓"
+        },
+        {
+            "url": "https://9280.kstore.space/wex.json",
+            "name": "王二小备 [2026-12-02]✓"
+        },
+        {
+            "name": "王二小备 [2026-12-02]✓",
+            "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top"
+        },
+        {
+            "name": "🌵影视资源 [2026-12-02]✓",
+            "url": "http://bp.tvbox.cam"
         },
         {
             "name": "嗷呜 [2026-11-30]✓",
@@ -29,18 +45,6 @@
             "url": "https://ztha.top/TVBox/thdjk.json"
         },
         {
-            "url": "https://9280.kstore.vip/newwex.json",
-            "name": "王二小 [2026-11-27]✓"
-        },
-        {
-            "url": "https://9280.kstore.space/wex.json",
-            "name": "王二小备 [2026-11-27]✓"
-        },
-        {
-            "name": "王二小备 [2026-11-27]✓",
-            "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top"
-        },
-        {
             "name": "东曦视界 [2026-11-27]✓",
             "url": "https://box.iqinu.com/"
         },
@@ -51,10 +55,6 @@
         {
             "url": "https://clun.top/box.json",
             "name": "cluntop [2026-11-12]✓"
-        },
-        {
-            "name": "🌵影视资源 [2026-11-07]✓",
-            "url": "http://bp.tvbox.cam"
         },
         {
             "name": "❤️L佬 [2026-10-31]✓",

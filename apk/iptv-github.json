@@ -1,7 +1,7 @@
 {
     "vbskycn": {
         "version": "1.9.8",
-        "name": "vbskycn-ipv4直播源 2026-12-02",
+        "name": "vbskycn-ipv4直播源 2026-12-03",
         "android": "",
         "desc": "",
         "url": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
@@ -9,15 +9,31 @@
     },
     "hujingguang": {
         "version": "1.9.8",
-        "name": "ChinaIPTV直播源 2026-12-02",
+        "name": "ChinaIPTV直播源 2026-12-03",
         "android": "",
         "desc": "",
         "url": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/refs/heads/main/cnTV_AutoUpdate.m3u8",
         "sub_dir": ""
     },
+    "q1017673817": {
+        "version": "1.9.8",
+        "name": "q1017673817 直播源 2026-12-03",
+        "android": "",
+        "desc": "",
+        "url": "https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt",
+        "sub_dir": ""
+    },
+    "kimwang1978": {
+        "version": "1.9.8",
+        "name": "港澳台 2026-12-03",
+        "android": "",
+        "desc": "",
+        "url": "https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/work/%E6%B8%AF%E6%BE%B3%E5%8F%B0.txt",
+        "sub_dir": ""
+    },
     "zilong7728": {
         "version": "1.9.8",
-        "name": "zilong7728直播源 2026-12-01",
+        "name": "zilong7728直播源 2026-12-02",
         "android": "",
         "desc": "",
         "url": "https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u",
@@ -25,23 +41,15 @@
     },
     "zhi35": {
         "version": "1.9.8",
-        "name": "zhi35直播源 2026-12-01",
+        "name": "zhi35直播源 2026-12-02",
         "android": "",
         "desc": "",
         "url": "https://raw.githubusercontent.com/zhi35/iptv/refs/heads/master/iptv.m3u",
         "sub_dir": ""
     },
-    "q1017673817": {
-        "version": "1.9.8",
-        "name": "q1017673817 直播源 2026-12-01",
-        "android": "",
-        "desc": "",
-        "url": "https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt",
-        "sub_dir": ""
-    },
     "kakaxi": {
         "version": "1.9.8",
-        "name": "kakaxi ipv4直播源 2026-12-01",
+        "name": "kakaxi ipv4直播源 2026-12-02",
         "android": "",
         "desc": "",
         "url": "https://raw.githubusercontent.com/kakaxi-1/IPTV/refs/heads/main/ipv4.txt",
@@ -49,23 +57,15 @@
     },
     "kakaxi-iptv": {
         "version": "1.9.8",
-        "name": "kakaxi-iptv直播源 2026-12-01",
+        "name": "kakaxi-iptv直播源 2026-12-02",
         "android": "",
         "desc": "",
         "url": "https://raw.githubusercontent.com/kakaxi-1/IPTV/refs/heads/main/iptv.txt",
         "sub_dir": ""
     },
-    "kimwang1978": {
-        "version": "1.9.8",
-        "name": "港澳台 2026-12-01",
-        "android": "",
-        "desc": "",
-        "url": "https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/work/%E6%B8%AF%E6%BE%B3%E5%8F%B0.txt",
-        "sub_dir": ""
-    },
     "lemonTV": {
         "version": "1.9.8",
-        "name": "MIGU直播源 2026-12-01",
+        "name": "MIGU直播源 2026-12-02",
         "android": "",
         "desc": "",
         "url": "https://raw.githubusercontent.com/jia070310/lemonTV/refs/heads/main/iptv-fe.m3u",
@@ -73,7 +73,7 @@
     },
     "CCSH": {
         "version": "1.9.8",
-        "name": "CCSH直播源 2026-12-01",
+        "name": "CCSH直播源 2026-12-02",
         "android": "",
         "desc": "",
         "url": "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u",
@@ -81,7 +81,7 @@
     },
     "skddyj": {
         "version": "1.9.8",
-        "name": "skddyj 直播源 2026-11-30",
+        "name": "skddyj 直播源 2026-12-02",
         "android": "",
         "desc": "",
         "url": "https://raw.githubusercontent.com/skddyj/iptv/refs/heads/main/IPTV.m3u",
