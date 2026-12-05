@@ -2,27 +2,31 @@
     "urls": [
         {
             "url": "https://qist.ugigc.dpdns.org/jsm.json",
-            "name": "qist [2026-12-04]✓"
+            "name": "qist [2026-12-05]✓"
         },
         {
             "url": "https://qist.ugigc.dpdns.org/dianshi.json",
-            "name": "qist2 [2026-12-04]✓"
+            "name": "qist2 [2026-12-05]✓"
         },
         {
             "url": "https://9280.kstore.vip/newwex.json",
-            "name": "王二小 [2026-12-04]✓"
+            "name": "王二小 [2026-12-05]✓"
         },
         {
             "url": "https://9280.kstore.space/wex.json",
-            "name": "王二小备 [2026-12-04]✓"
+            "name": "王二小备 [2026-12-05]✓"
         },
         {
-            "name": "嗷呜 [2026-12-04]✓",
+            "name": "嗷呜 [2026-12-05]✓",
             "url": "http://www.xn--nsr30bl8nb2kyt7a8vs.top/tv"
         },
         {
-            "name": "嗷呜 [2026-12-04]✓",
+            "name": "嗷呜 [2026-12-05]✓",
             "url": "http://itv666.cc/aowu/config.webp"
+        },
+        {
+            "name": "王二小备 [2026-12-05]✓",
+            "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top"
         },
         {
             "name": "🌵影视资源 [2026-12-02]✓",
@@ -219,10 +223,6 @@
         {
             "name": "❤️VIP📚在线 [1970-01-01]✓",
             "url": "https://jiekou.netlify.app/svip.json"
-        },
-        {
-            "name": "王二小备 [2026-12-02]✗",
-            "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top"
         },
         {
             "name": "嗷呜 [2026-11-22]✗",
