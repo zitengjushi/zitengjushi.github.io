@@ -2,11 +2,15 @@
     "urls": [
         {
             "url": "https://qist.ugigc.dpdns.org/jsm.json",
-            "name": "qist [2026-12-05]✓"
+            "name": "qist [2026-12-06]✓"
         },
         {
             "url": "https://qist.ugigc.dpdns.org/dianshi.json",
-            "name": "qist2 [2026-12-05]✓"
+            "name": "qist2 [2026-12-06]✓"
+        },
+        {
+            "url": "https://8815.kstore.vip/tvbox/wmz",
+            "name": "网络接口 [2026-12-06]✓"
         },
         {
             "url": "https://9280.kstore.vip/newwex.json",
@@ -35,10 +39,6 @@
         {
             "name": "摸鱼儿 [2026-11-30]✓",
             "url": "http://www.y456y.com"
-        },
-        {
-            "url": "https://8815.kstore.vip/tvbox/wmz",
-            "name": "网络接口 [2026-11-29]✓"
         },
         {
             "name": "❤️挺好 [2026-11-29]✓",
