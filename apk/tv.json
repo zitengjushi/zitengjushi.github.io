@@ -72,75 +72,75 @@
     "sub_dir": "https://github.com/HTWMedia/HTV/releases/download/v5.0.0%E6%9B%B4%E6%96%B0/HTV-v5.0.0.apk"
   },
   "mytv-android-all-sdk23-disguised.apk": {
-    "version": "2.2.0.219",
+    "version": "3.0.0.252",
     "name": "电视直播(伪装版) [sdk23]",
     "logo": "/images/dszb.jpeg",
     "android": "",
     "desc": "可自定义直播源，基于天光云影开发，伪装版本，伪装成Z视介（com.chinablue.tv）。解决鸿蒙系统小窗无法横屏，支持超级桌面。",
     "url": "https://github.com/mytv-android/mytv-android",
-    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V2.2.0.219/mytv-android-tv-2.2.0.219-all-sdk23-disguised.apk"
+    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V3.0.0.252/mytv-android-tv-3.0.0.252-all-sdk23-disguised.apk"
   },
   "mytv-android-all-sdk23-original.apk": {
-    "version": "2.2.0.219",
+    "version": "3.0.0.252",
     "name": "电视直播(正常版) [sdk23]",
     "logo": "/images/dszb.jpeg",
     "android": "推荐",
     "desc": "可自定义直播源，基于天光云影开发",
     "url": "https://github.com/mytv-android/mytv-android",
-    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V2.2.0.219/mytv-android-tv-2.2.0.219-all-sdk23-original.apk"
+    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V3.0.0.252/mytv-android-tv-3.0.0.252-all-sdk23-original.apk"
   },
   "mytv-android-arm64-v8a-sdk23-original.apk": {
-    "version": "2.2.0.219",
+    "version": "3.0.0.252",
     "name": "电视直播(正常版) [arm64·v8a·sdk23]",
     "logo": "/images/dszb.jpeg",
     "android": "",
     "desc": "可自定义直播源，基于天光云影开发",
     "url": "https://github.com/mytv-android/mytv-android",
-    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V2.2.0.219/mytv-android-tv-2.2.0.219-arm64-v8a-sdk23-original.apk"
+    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V3.0.0.252/mytv-android-tv-3.0.0.252-arm64-v8a-sdk23-original.apk"
   },
   "mytv-android-arm64-v8a-sdk23-x5offline.apk": {
-    "version": "2.2.0.219",
+    "version": "3.0.0.252",
     "name": "电视直播(arm64-v8a-sdk23-x5offline) [arm64·v8a·sdk23·x5offline]",
     "logo": "/images/dszb.jpeg",
     "android": "",
     "desc": "可自定义直播源，基于天光云影开发",
     "url": "https://github.com/mytv-android/mytv-android",
-    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V2.2.0.219/mytv-android-tv-2.2.0.219-arm64-v8a-sdk23-x5offline.apk"
+    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V3.0.0.252/mytv-android-tv-3.0.0.252-arm64-v8a-sdk23-x5offline.apk"
   },
   "mytv-android-armeabi-v7a-sdk23-original.apk": {
-    "version": "2.2.0.219",
+    "version": "3.0.0.252",
     "name": "电视直播(正常版) [armeabi·v7a·sdk23]",
     "logo": "/images/dszb.jpeg",
     "android": "",
     "desc": "可自定义直播源，基于天光云影开发",
     "url": "https://github.com/mytv-android/mytv-android",
-    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V2.2.0.219/mytv-android-tv-2.2.0.219-armeabi-v7a-sdk23-original.apk"
+    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V3.0.0.252/mytv-android-tv-3.0.0.252-armeabi-v7a-sdk23-original.apk"
   },
   "mytv-android-armeabi-v7a-sdk23-x5offline.apk": {
-    "version": "2.2.0.219",
+    "version": "3.0.0.252",
     "name": "电视直播(armeabi-v7a-sdk23-x5offline) [armeabi·v7a·sdk23·x5offline]",
     "logo": "/images/dszb.jpeg",
     "android": "",
     "desc": "可自定义直播源，基于天光云影开发",
     "url": "https://github.com/mytv-android/mytv-android",
-    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V2.2.0.219/mytv-android-tv-2.2.0.219-armeabi-v7a-sdk23-x5offline.apk"
+    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V3.0.0.252/mytv-android-tv-3.0.0.252-armeabi-v7a-sdk23-x5offline.apk"
   },
   "mytv-android-x86-sdk23-original.apk": {
-    "version": "2.2.0.219",
+    "version": "3.0.0.252",
     "name": "电视直播(正常版) [x86·sdk23]",
     "logo": "/images/dszb.jpeg",
     "android": "",
     "desc": "可自定义直播源，基于天光云影开发",
     "url": "https://github.com/mytv-android/mytv-android",
-    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V2.2.0.219/mytv-android-tv-2.2.0.219-x86-sdk23-original.apk"
+    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V3.0.0.252/mytv-android-tv-3.0.0.252-x86-sdk23-original.apk"
   },
   "mytv-android-x86_64-sdk23-original.apk": {
-    "version": "2.2.0.219",
+    "version": "3.0.0.252",
     "name": "电视直播(正常版) [x86_64·sdk23]",
     "logo": "/images/dszb.jpeg",
     "android": "",
     "desc": "可自定义直播源，基于天光云影开发",
     "url": "https://github.com/mytv-android/mytv-android",
-    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V2.2.0.219/mytv-android-tv-2.2.0.219-x86_64-sdk23-original.apk"
+    "sub_dir": "https://github.com/mytv-android/mytv-android/releases/download/V3.0.0.252/mytv-android-tv-3.0.0.252-x86_64-sdk23-original.apk"
   }
 }
