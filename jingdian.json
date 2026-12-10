@@ -1,16 +1,16 @@
 {
     "urls": [
         {
-            "url": "https://8815.kstore.vip/tvbox/wmz",
-            "name": "网络接口 [2026-12-09]✓"
-        },
-        {
             "url": "https://qist.ugigc.dpdns.org/jsm.json",
-            "name": "qist [2026-12-09]✓"
+            "name": "qist [2026-12-10]✓"
         },
         {
             "url": "https://qist.ugigc.dpdns.org/dianshi.json",
-            "name": "qist2 [2026-12-09]✓"
+            "name": "qist2 [2026-12-10]✓"
+        },
+        {
+            "url": "https://8815.kstore.vip/tvbox/wmz",
+            "name": "网络接口 [2026-12-09]✓"
         },
         {
             "url": "https://9280.kstore.vip/newwex.json",
