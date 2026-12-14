@@ -1,0 +1,3 @@
+本期更新：
+1、三音源融合V9.9.9，融合了市面上优质的3个音源，目前音质很好
+2、此链接为一个不错的落雪桌面魔改版本，大家可以试试https://github.com/fssdyql/LX-music-BLive-desktop
