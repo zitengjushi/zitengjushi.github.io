@@ -2,11 +2,27 @@
     "urls": [
         {
             "url": "https://qist.ugigc.dpdns.org/jsm.json",
-            "name": "qist [2026-12-16]✓"
+            "name": "qist [2026-12-17]✓"
         },
         {
             "url": "https://qist.ugigc.dpdns.org/dianshi.json",
-            "name": "qist2 [2026-12-16]✓"
+            "name": "qist2 [2026-12-17]✓"
+        },
+        {
+            "url": "https://clun.top/box.json",
+            "name": "cluntop [2026-12-17]✓"
+        },
+        {
+            "url": "https://9280.kstore.vip/newwex.json",
+            "name": "王二小 [2026-12-17]✓"
+        },
+        {
+            "url": "https://9280.kstore.space/wex.json",
+            "name": "王二小备 [2026-12-17]✓"
+        },
+        {
+            "name": "王二小备 [2026-12-17]✓",
+            "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top"
         },
         {
             "name": "嗷呜 [2026-12-16]✓",
@@ -17,24 +33,8 @@
             "url": "http://itv666.cc/aowu/config.webp"
         },
         {
-            "url": "https://clun.top/box.json",
-            "name": "cluntop [2026-12-16]✓"
-        },
-        {
             "name": "摸鱼儿 [2026-12-15]✓",
             "url": "http://www.y456y.com"
-        },
-        {
-            "url": "https://9280.kstore.vip/newwex.json",
-            "name": "王二小 [2026-12-15]✓"
-        },
-        {
-            "url": "https://9280.kstore.space/wex.json",
-            "name": "王二小备 [2026-12-15]✓"
-        },
-        {
-            "name": "王二小备 [2026-12-15]✓",
-            "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top"
         },
         {
             "url": "https://8815.kstore.vip/tvbox/wmz",
