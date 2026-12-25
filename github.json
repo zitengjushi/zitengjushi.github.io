@@ -1,16 +1,28 @@
 {
     "urls": [
         {
-            "name": "潇洒 2026-12-24",
+            "name": "潇洒 2026-12-25",
             "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json"
         },
         {
-            "name": "EasyTV主力 2026-12-24",
+            "name": "EasyTV主力 2026-12-25",
             "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
         },
         {
-            "name": "牛虎 2026-12-24",
+            "name": "牛虎 2026-12-25",
             "url": "https://raw.githubusercontent.com/niubihu1/tvbox/refs/heads/main/1.json"
+        },
+        {
+            "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
+            "name": "大而全的配置 2026-12-25"
+        },
+        {
+            "url": "https://raw.githubusercontent.com/qist/tvbox/master/0826.json",
+            "name": "饭太硬 2026-12-25"
+        },
+        {
+            "name": "ggrrttyyiii 2026-12-25",
+            "url": "https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
         },
         {
             "url": "https://raw.githubusercontent.com/maoystv/6/refs/heads/main/000.json",
@@ -25,28 +37,16 @@
             "name": "南风无广 2026-12-24"
         },
         {
-            "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
-            "name": "大而全的配置 2026-12-23"
-        },
-        {
-            "url": "https://raw.githubusercontent.com/qist/tvbox/master/0826.json",
-            "name": "饭太硬 2026-12-23"
-        },
-        {
-            "name": "爬虫单仓 2026-12-23",
+            "name": "爬虫单仓 2026-12-24",
             "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-self.json"
         },
         {
-            "name": "thqPrivateRepo 2026-12-23",
+            "name": "thqPrivateRepo 2026-12-24",
             "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox.json"
         },
         {
             "name": "zheng197600 2026-12-22",
             "url": "https://raw.githubusercontent.com/zheng197600/tvbox/refs/heads/main/0820.json"
-        },
-        {
-            "name": "ggrrttyyiii 2026-12-21",
-            "url": "https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
         },
         {
             "url": "https://raw.githubusercontent.com/qist/tvbox/master/0825.json",
