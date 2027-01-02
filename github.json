@@ -1,16 +1,24 @@
 {
     "urls": [
         {
+            "name": "潇洒 2027-01-02",
+            "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json"
+        },
+        {
+            "name": "EasyTV主力 2027-01-02",
+            "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
+        },
+        {
             "name": "牛虎 2027-01-01",
             "url": "https://raw.githubusercontent.com/niubihu1/tvbox/refs/heads/main/1.json"
         },
         {
-            "name": "潇洒 2027-01-01",
-            "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json"
+            "name": "爬虫单仓 2027-01-01",
+            "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-self.json"
         },
         {
-            "name": "EasyTV主力 2027-01-01",
-            "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
+            "name": "thqPrivateRepo 2027-01-01",
+            "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox.json"
         },
         {
             "name": "xiaohaozifeifeifei 2026-12-31",
@@ -27,14 +35,6 @@
         {
             "url": "https://raw.githubusercontent.com/qist/tvbox/master/0826.json",
             "name": "饭太硬 2026-12-31"
-        },
-        {
-            "name": "爬虫单仓 2026-12-31",
-            "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-self.json"
-        },
-        {
-            "name": "thqPrivateRepo 2026-12-31",
-            "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox.json"
         },
         {
             "name": "ggrrttyyiii 2026-12-31",
